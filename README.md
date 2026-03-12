@@ -1,6 +1,6 @@
 # Serenity REST Screenplay API Automation
 
-Indicar que las pruebas se ejecutan contra la API pública de Swagger Petstore:
+Las pruebas se ejecutan contra la API pública de Swagger Petstore:
 
 ## 2. API utilizada para las pruebas
 
